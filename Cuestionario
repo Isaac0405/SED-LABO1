@@ -1,0 +1,28 @@
+¿Cuál es el punto más débil de PGP?
+El punto más débil de PGP es la gestión de claves y la usabilidad. Si los usuarios no verifican bien las claves o cometen errores al usarlas, pueden quedar expuestos a ataques. Además, su sistema de confianza entre usuarios (Web of Trust) es difícil de manejar y poco escalable.
+¿Cuándo es conveniente utilizar solamente cifrado simétrico?
+El cifrado simétrico es especialmente útil en situaciones donde la velocidad, eficiencia y simplicidad son clave. Usa solo cifrado simétrico cuando ya compartiste la clave de forma segura y necesitas rapidez, como en redes privadas, backups o dispositivos con pocos recursos. No es ideal en entornos abiertos porque compartir la clave de forma segura es complicado.
+¿En qué consiste el ciclo de vida del desarrollo de software seguro (etapa por etapa)?
+Planificación:
+Se identifican requisitos funcionales y de seguridad.
+Se evalúan riesgos potenciales y se define una estrategia de seguridad.
+Análisis de requisitos:
+Se documentan requisitos específicos de seguridad (por ejemplo, cifrado, autenticación).
+Se consideran normativas y estándares aplicables (como OWASP, ISO/IEC 27001).
+Diseño:
+Se crean arquitecturas seguras (por ejemplo, separación de privilegios, control de acceso).
+Se realizan revisiones de diseño para detectar posibles vulnerabilidades.
+Desarrollo:
+Se aplican prácticas seguras de codificación (validación de entradas, manejo de errores).
+Se integran herramientas de análisis estático para detectar fallos en el código.
+Pruebas:
+Se realizan pruebas de seguridad como escaneo de vulnerabilidades, pruebas de penetración y análisis dinámico.
+Se verifica que el software cumpla con los requisitos de seguridad definidos.
+Implementación:
+Se asegura que el entorno de despliegue sea seguro (configuración de servidores, certificados, etc.).
+Se aplican controles de acceso y monitoreo.
+Mantenimiento:
+Se actualiza el software ante nuevas amenazas.
+Se realiza monitoreo continuo y gestión de incidentes.
+Retiro o desactivación
+Se eliminan datos sensibles de forma segura.
